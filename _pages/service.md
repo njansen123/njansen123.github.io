@@ -209,7 +209,7 @@ redirect_from:
 <h3 class="mt-3" style="font-size:1.05rem;font-weight:600;">Awards of my PhD students</h3>
 <ul class="service-list">
   <li><b>2026:</b> Thom Badings: <a href="https://etaps.org/awards/doctoral-dissertation/" target="_blank">ETAPS Doctoral Dissertation Award</a>, IPA Dissertation Award and <a href="https://khmw.nl/interview-met-thom-badings-winnaar-kees-schouhamer-immink-proefschriftprijs/" target="_blank">KHMW Kees Schouhamer Immink Proefschriftprijs</a>, for his thesis <i>Robust Verification of Stochastic Systems: Guarantees in the Presence of Uncertainty</i> (PhD cum laude, 2025).</li>
-  <li><b>2025:</b> Thom Badings: Honorable Mention, <a href="https://erlangenhub.ox.ac.uk/thom-badings-aaai-2026-honourable-mention/" target="_blank">AAAI/ACM SIGAI Doctoral Dissertation Award</a>.</li>
+  <li><b>2026:</b> Thom Badings: Honorable Mention, <a href="https://erlangenhub.ox.ac.uk/thom-badings-aaai-2026-honourable-mention/" target="_blank">AAAI/ACM SIGAI Doctoral Dissertation Award</a>.</li>
   <li><b>2023:</b> Eline Bovy: <a href="https://ii.tudelft.nl/bnvki/conference-report-bnaic-benelearn-2023/" target="_blank">BNAIC/BeNeLearn Best Thesis Award</a>; she also holds a Christine Mohrmann Stipend for promising female PhD students at Radboud University.</li>
 </ul>
 </div>
